@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Sistem Carian ID DELIMa - SK Desa Aman",
+  "short_name": "DELIMa SKDA",
+  "description": "Sistem Carian ID DELIMa Murid Sekolah Kebangsaan Desa Aman",
+  "lang": "ms-MY",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f0f7ff",
+  "theme_color": "#006ec5",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://iili.io/oI0FqYX.md.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cari Murid",
+      "short_name": "Cari",
+      "description": "Buka sistem carian DELIMa",
+      "url": "./"
+    }
+  ]
+}
